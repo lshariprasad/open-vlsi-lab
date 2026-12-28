@@ -194,3 +194,91 @@ Full health audit, alerts and Lighthouse remain unverified. Weekly creation allo
 Next three priorities supersede earlier ordering. Verify hub CI, review CCU #18, refresh health inventory.
 
 [Hub PR #1](https://github.com/lshariprasad/open-vlsi-lab/pull/1) opened. Initial push checks passed. CCU successes cover simulation and summary validation only.
+
+
+## 2026-12-28 23:42 IST heartbeat
+
+Hub PR 1 merged. Health PR pending creation. CCU open items unchanged.
+Portfolio build verified on portfolio-upgrade. PR 18 blocked by deletions.
+Pages absent and weekly allowance used. Lighthouse, dependency alerts and link validation pending.
+Next priorities are issue 17, dependency audit and Pages preparation.
+
+### Public repository baseline before this PR
+
+22 of 66 projects returned a latest default-branch run. All 22 passed.
+None means no run returned. This provisional score measures visible evidence only.
+Each flag earns ten points and a successful latest run earns twenty.
+R = root README.md at least 500 bytes, L = recognized license, W = workflow directory files,
+T = test, tb or verify path heuristic, S = security policy, D = Dependabot configuration,
+M = topics plus description, F = pushed since 2026-09-29 UTC.
+
+| Repository | Score / 100 | Flags | Latest run |
+| --- | ---: | --- | --- |
+| [LeetCode-Feedback](https://github.com/lshariprasad/LeetCode-Feedback) | 10 | `R-------` | none |
+| [SQL---DATABASES-LEARNING](https://github.com/lshariprasad/SQL---DATABASES-LEARNING) | 10 | `R-------` | none |
+| [Transmission-and-Distribution-for-Power-Sector](https://github.com/lshariprasad/Transmission-and-Distribution-for-Power-Sector) | 10 | `R-------` | none |
+| [xtce-parser](https://github.com/lshariprasad/xtce-parser) | 10 | `R-------` | none |
+| [1_Xschem](https://github.com/lshariprasad/1_Xschem) | 20 | `R------F` | none |
+| [2_Magic_VLSI](https://github.com/lshariprasad/2_Magic_VLSI) | 20 | `R------F` | none |
+| [agentvault](https://github.com/lshariprasad/agentvault) | 20 | `RL------` | none |
+| [BULIDATHON-2026](https://github.com/lshariprasad/BULIDATHON-2026) | 20 | `RL------` | none |
+| [CaptiveSnap](https://github.com/lshariprasad/CaptiveSnap) | 20 | `RL------` | none |
+| [DEV-APP](https://github.com/lshariprasad/DEV-APP) | 20 | `R------F` | none |
+| [dnSpy-Unity-mono](https://github.com/lshariprasad/dnSpy-Unity-mono) | 20 | `R--T----` | none |
+| [HTH026SA03](https://github.com/lshariprasad/HTH026SA03) | 20 | `RL------` | none |
+| [Machine-Learning-ML](https://github.com/lshariprasad/Machine-Learning-ML) | 20 | `RL------` | none |
+| [PCB](https://github.com/lshariprasad/PCB) | 20 | `R------F` | none |
+| [Project-Car](https://github.com/lshariprasad/Project-Car) | 20 | `R--T----` | none |
+| [Projects](https://github.com/lshariprasad/Projects) | 20 | `RL------` | none |
+| [Raven-vs-Shooter](https://github.com/lshariprasad/Raven-vs-Shooter) | 20 | `RL------` | none |
+| [SafeSphere-AI](https://github.com/lshariprasad/SafeSphere-AI) | 20 | `R------F` | none |
+| [Stock-Trading-Agent](https://github.com/lshariprasad/Stock-Trading-Agent) | 20 | `R-----M-` | none |
+| [ECA1419---Embedded-System](https://github.com/lshariprasad/ECA1419---Embedded-System) | 30 | `R--T---F` | none |
+| [Embedded-Linux-Research](https://github.com/lshariprasad/Embedded-Linux-Research) | 30 | `RL-----F` | none |
+| [HS-IOTWEB](https://github.com/lshariprasad/HS-IOTWEB) | 30 | `R-W-S---` | none |
+| [mypy](https://github.com/lshariprasad/mypy) | 30 | `R-WT----` | none |
+| [next.js](https://github.com/lshariprasad/next.js) | 30 | `-LWT----` | none |
+| [pancad](https://github.com/lshariprasad/pancad) | 30 | `RL-T----` | none |
+| [PRODUCT](https://github.com/lshariprasad/PRODUCT) | 30 | `RL-----F` | none |
+| [qwix](https://github.com/lshariprasad/qwix) | 30 | `RL-T----` | none |
+| [cameratrapai](https://github.com/lshariprasad/cameratrapai) | 40 | `RLWT----` | none |
+| [docs-content](https://github.com/lshariprasad/docs-content) | 40 | `RLWT----` | none |
+| [first-contributions](https://github.com/lshariprasad/first-contributions) | 40 | `RLW-S---` | none |
+| [gnuradio-fork](https://github.com/lshariprasad/gnuradio-fork) | 40 | `RLWT----` | none |
+| [orbax](https://github.com/lshariprasad/orbax) | 40 | `RLWT----` | none |
+| [osv.dev](https://github.com/lshariprasad/osv.dev) | 40 | `RLWT----` | none |
+| [tunix](https://github.com/lshariprasad/tunix) | 40 | `RLWT----` | none |
+| [uba10-co2-quiz](https://github.com/lshariprasad/uba10-co2-quiz) | 40 | `R------F` | success |
+| [uba10-co3-quiz](https://github.com/lshariprasad/uba10-co3-quiz) | 40 | `R------F` | success |
+| [arduino-ide](https://github.com/lshariprasad/arduino-ide) | 50 | `RLWT-D--` | none |
+| [BitRushJS](https://github.com/lshariprasad/BitRushJS) | 50 | `R-W----F` | success |
+| [CSS](https://github.com/lshariprasad/CSS) | 50 | `R-W----F` | success |
+| [google-api-python-client](https://github.com/lshariprasad/google-api-python-client) | 50 | `RLWTS---` | none |
+| [hushh_Tech_website](https://github.com/lshariprasad/hushh_Tech_website) | 50 | `RLWTS---` | none |
+| [JavaScript-](https://github.com/lshariprasad/JavaScript-) | 50 | `R-W----F` | success |
+| [master-web-development](https://github.com/lshariprasad/master-web-development) | 50 | `RLWTS---` | none |
+| [opencode](https://github.com/lshariprasad/opencode) | 50 | `RLWTS---` | none |
+| [pandas](https://github.com/lshariprasad/pandas) | 50 | `RLWT-D--` | none |
+| [Power-Electronics](https://github.com/lshariprasad/Power-Electronics) | 50 | `R-W----F` | success |
+| [PowerSystem---1-and-2-Matlab-](https://github.com/lshariprasad/PowerSystem---1-and-2-Matlab-) | 50 | `R-W----F` | success |
+| [Python-Projects](https://github.com/lshariprasad/Python-Projects) | 50 | `R-W----F` | success |
+| [termux-app](https://github.com/lshariprasad/termux-app) | 50 | `R-WTSD--` | none |
+| [transformers](https://github.com/lshariprasad/transformers) | 50 | `RLWTS---` | none |
+| [C-Program](https://github.com/lshariprasad/C-Program) | 60 | `R-W--D-F` | success |
+| [Digital-Circuit](https://github.com/lshariprasad/Digital-Circuit) | 60 | `R-W--D-F` | success |
+| [ElectroMagentics-Code](https://github.com/lshariprasad/ElectroMagentics-Code) | 60 | `R-WT---F` | success |
+| [HTML-1](https://github.com/lshariprasad/HTML-1) | 60 | `R-W--D-F` | success |
+| [IoT-LAB](https://github.com/lshariprasad/IoT-LAB) | 60 | `RLW----F` | success |
+| [LandmarkDiff-public](https://github.com/lshariprasad/LandmarkDiff-public) | 60 | `RLWTSD--` | none |
+| [MPMC](https://github.com/lshariprasad/MPMC) | 60 | `R-W-S--F` | success |
+| [open-vlsi-lab](https://github.com/lshariprasad/open-vlsi-lab) | 60 | `-LWT---F` | success |
+| [Python](https://github.com/lshariprasad/Python) | 60 | `R-WT---F` | success |
+| [tensorflow](https://github.com/lshariprasad/tensorflow) | 60 | `RLWTSD--` | none |
+| [Assignment-Submission-Numerical-Methods](https://github.com/lshariprasad/Assignment-Submission-Numerical-Methods) | 70 | `R-W-SD-F` | success |
+| [MATLAB-PROGRAM](https://github.com/lshariprasad/MATLAB-PROGRAM) | 70 | `R-W-SD-F` | success |
+| [stick-man-code-quest](https://github.com/lshariprasad/stick-man-code-quest) | 70 | `RLWT---F` | success |
+| [gnuradio-ci-prototype](https://github.com/lshariprasad/gnuradio-ci-prototype) | 80 | `R-WTSD-F` | success |
+| [Control-System](https://github.com/lshariprasad/Control-System) | 90 | `RLWTSD-F` | success |
+| [VLSI_PREPATION](https://github.com/lshariprasad/VLSI_PREPATION) | 90 | `RLWTSD-F` | success |
+
+Scores omit private alert details. A missing flag warrants manual review before proposing changes.
