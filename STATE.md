@@ -192,3 +192,5 @@ Hub PR pending at recording time. Local Gray tests passed for all 16 codes and c
 
 Full health audit, alerts and Lighthouse remain unverified. Weekly creation allowance used.
 Next three priorities supersede earlier ordering. Verify hub CI, review CCU #18, refresh health inventory.
+
+[Hub PR #1](https://github.com/lshariprasad/open-vlsi-lab/pull/1) opened. Initial push checks passed. CCU successes cover simulation and summary validation only.
