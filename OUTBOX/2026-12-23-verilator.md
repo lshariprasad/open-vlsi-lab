@@ -1,0 +1,1 @@
+[Issue 9683](https://github.com/verilator/verilator/issues/9683) overlaps [PR 9684](https://github.com/verilator/verilator/pull/9684). [Agent guidelines](https://github.com/verilator/verilator/blob/master/AGENTS.md) require human submission. Skipped.
