@@ -1,0 +1,14 @@
+name: Gray RTL
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update && sudo apt-get install -y iverilog
+      - working-directory: rtl/gray
+        run: iverilog -g2012 -s tb -o sim gray.v tb.sv && vvp sim

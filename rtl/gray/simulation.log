@@ -1,0 +1,4 @@
+Icarus Verilog version 12.0 (stable) ()
+Icarus Verilog runtime version 12.0 (stable) ()
+PASS: 16 codes, inverse decoding and cyclic adjacency
+tb.sv:25: $finish called at 16 (1s)

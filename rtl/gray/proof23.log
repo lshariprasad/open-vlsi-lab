@@ -1,0 +1,5 @@
+ Yosys 0.33 (git sha1 2584903a060)
+Import proof for assert: $0$formal$verify23.sv:6$3_CHECK[0:0]$8 when 1'1.
+Import proof for assert: $0$formal$verify23.sv:7$4_CHECK[0:0]$10 when 1'1.
+SAT proof finished - no model found: SUCCESS!
+Yosys 0.33 (git sha1 2584903a060)
