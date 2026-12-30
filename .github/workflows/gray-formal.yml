@@ -1,0 +1,20 @@
+name: Gray formal proof
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  prove:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends yosys
+      - working-directory: rtl/gray
+        run: |
+          yosys -V
+          yosys -p 'read_verilog -formal -sv gray.v verify23.sv; prep -top verify -flatten; sat -verify -prove-asserts'
