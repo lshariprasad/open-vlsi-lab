@@ -36,3 +36,14 @@ or verify physical measurements.
 | Missing field or nonfinite number | Reject with line number |
 
 Run `python -B -m unittest -v test_vtc` to reproduce the synthetic tests.
+
+## Check documentation before submitting
+
+From the repository root, run `python -B check_docs.py` after staging new files.
+The checker reads the working copies of tracked Markdown files. Use relative
+paths with exact capitalization and give each diagram a short text description.
+Run `python -B -m unittest test_docs` to exercise the checker.
+
+Coverage includes simple inline Markdown links and HTML image sources.
+External URLs, heading anchors, reference links and complex Markdown syntax
+need separate review. A nonempty label alone cannot establish accessibility.
