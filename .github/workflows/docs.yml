@@ -14,3 +14,11 @@ jobs:
           persist-credentials: false
       - run: python3 -B -m unittest test_docs
       - run: python3 -B check_docs.py
+      - name: Verify immutable workflow references
+        run: |
+          if ! /usr/bin/python3 -B -c 'import yaml'; then
+            sudo apt-get update
+            sudo apt-get install -y python3-yaml
+          fi
+          /usr/bin/python3 -B -m unittest test_pins
+          /usr/bin/python3 -B check_pins.py
