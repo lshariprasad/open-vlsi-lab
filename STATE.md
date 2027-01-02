@@ -310,3 +310,12 @@ CCU PRs 18, 16, 15, 14, 13 and 4 remain open with issue 17.
 Hub documentation CI proposed. Magic local references passed 80/80.
 Pages creation allowance used this week. Alert access and Lighthouse still outstanding.
 Next priorities are dependency review, Magic caption quality and the weekly roadmap.
+
+## 2027-01-02 08:49 IST heartbeat
+
+[Dependency review](LOG/2027-01-02.md). Hub PR 5 merged. Main passed 5/5.
+66 public projects in scope. Hub and Magic showed recent pushes.
+Hub pin validation proposed. Prior score table predates the security policy.
+CCU PRs 18, 16, 15, 14, 13 and 4 open. Issue 17 unresolved.
+Alert queries forbidden. Weekly repository limit still applies. Lighthouse pending.
+Next priorities are the weekly report, Magic caption review and Pages inventory.
